@@ -19,5 +19,8 @@
   "version": {
     "license": "MIT",
     "approval_notes": "The add-on needs the companion native application \"shakkei\" (Linux only, MIT, Rust): https://github.com/Elyxel/shakkei\n\nTo test it on Linux with Rust installed:\n  git clone https://github.com/Elyxel/shakkei\n  cargo install --path shakkei\n  shakkei init\n  shakkei set --color '#7650e2'\n  shakkei firefox\n(run the printed sudo command if there is one, and set enabled = true for the \"firefox\" target in ~/.config/shakkei/config.toml if it is off). Then focus the Firefox window: the theme changes.\n\nWithout the application the add-on opens one local setup page after installation and does nothing else.\nNo build step: the submitted files are the sources."
-  }
+  },
+  "tags": [
+    "dark mode"
+  ]
 }
