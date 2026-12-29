@@ -1,0 +1,394 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Shakkei",
+  "author": "Shinkiro",
+  "themes": [
+    {
+      "name": "Shakkei",
+      "appearance": "dark",
+      "style": {
+        "background.appearance": "blurred",
+        "background": "{{ surface|alpha(glass_window) }}",
+        "border": "{{ line }}",
+        "border.variant": "{{ line|alpha(0.6) }}",
+        "scrollbar.track.border": "#00000000",
+        "pane_group.border": "{{ line }}",
+        "border.focused": "{{ accent_bright }}",
+        "border.selected": "{{ accent }}",
+        "border.transparent": "#00000000",
+        "border.disabled": "{{ line|alpha(0.5) }}",
+        "elevated_surface.background": "{{ container }}",
+        "surface.background": "{{ surface }}",
+        "element.background": "{{ container_high }}",
+        "element.hover": "{{ container_highest }}",
+        "element.active": "{{ line }}",
+        "element.selected": "{{ accent_soft }}",
+        "element.disabled": "{{ container|alpha(0.6) }}",
+        "element.selection_background": "{{ accent|alpha(0.4) }}",
+        "drop_target.background": "{{ accent|alpha(0.25) }}",
+        "drop_target.border": "{{ accent_bright }}",
+        "ghost_element.background": "#00000000",
+        "ghost_element.hover": "{{ container_highest|alpha(0.6) }}",
+        "ghost_element.active": "{{ container_highest }}",
+        "ghost_element.selected": "{{ accent_soft|alpha(0.8) }}",
+        "ghost_element.disabled": "#00000000",
+        "text": "{{ text }}",
+        "text.muted": "{{ text_muted }}",
+        "text.placeholder": "{{ text_dim }}",
+        "text.disabled": "{{ text_dim }}",
+        "text.accent": "{{ accent_bright }}",
+        "icon": "{{ text }}",
+        "icon.muted": "{{ text_muted }}",
+        "icon.disabled": "{{ text_dim }}",
+        "icon.placeholder": "{{ text_dim }}",
+        "icon.accent": "{{ accent_bright }}",
+        "debugger.accent": "{{ error }}",
+        "status_bar.background": "{{ surface|alpha(glass_window) }}",
+        "title_bar.background": "{{ surface|alpha(glass_window) }}",
+        "title_bar.inactive_background": "{{ surface|alpha(glass_window) }}",
+        "toolbar.background": "#00000000",
+        "tab_bar.background": "#00000000",
+        "tab.inactive_background": "#00000000",
+        "tab.active_background": "{{ container_high|alpha(0.8) }}",
+        "search.match_background": "{{ warning|alpha(0.28) }}",
+        "search.active_match_background": "{{ warning|alpha(0.5) }}",
+        "panel.background": "#00000000",
+        "panel.focused_border": "{{ accent_bright }}",
+        "panel.indent_guide": "{{ line|alpha(0.6) }}",
+        "panel.indent_guide_hover": "{{ outline }}",
+        "panel.indent_guide_active": "{{ outline }}",
+        "panel.overlay_background": "{{ container }}",
+        "panel.overlay_hover": "{{ container_high }}",
+        "pane.focused_border": "#00000000",
+        "scrollbar.thumb.background": "{{ text|alpha(0.16) }}",
+        "scrollbar.thumb.hover_background": "{{ text|alpha(0.28) }}",
+        "scrollbar.thumb.active_background": "{{ text|alpha(0.36) }}",
+        "scrollbar.thumb.border": "#00000000",
+        "scrollbar.track.background": "#00000000",
+        "minimap.thumb.background": "{{ text|alpha(0.1) }}",
+        "minimap.thumb.hover_background": "{{ text|alpha(0.16) }}",
+        "minimap.thumb.active_background": "{{ text|alpha(0.22) }}",
+        "minimap.thumb.border": "#00000000",
+        "editor.foreground": "{{ text }}",
+        "editor.code_lens.foreground": "{{ text_dim }}",
+        "editor.background": "#00000000",
+        "editor.gutter.background": "#00000000",
+        "editor.subheader.background": "{{ container }}",
+        "editor.active_line.background": "{{ container_high|alpha(0.7) }}",
+        "editor.highlighted_line.background": "{{ accent|alpha(0.18) }}",
+        "editor.debugger_active_line.background": "{{ warning|alpha(0.16) }}",
+        "editor.line_number": "{{ text_dim }}",
+        "editor.active_line_number": "{{ text }}",
+        "editor.hover_line_number": "{{ text_muted }}",
+        "editor.invisible": "{{ line }}",
+        "editor.wrap_guide": "{{ line|alpha(0.6) }}",
+        "editor.active_wrap_guide": "{{ line }}",
+        "editor.indent_guide": "{{ line|alpha(0.6) }}",
+        "editor.indent_guide_active": "{{ outline }}",
+        "editor.document_highlight.read_background": "{{ accent|alpha(0.24) }}",
+        "editor.document_highlight.write_background": "{{ accent|alpha(0.36) }}",
+        "editor.document_highlight.bracket_background": "{{ accent|alpha(0.4) }}",
+        "editor.diff_hunk.added.background": "{{ term.color2|alpha(0.13) }}",
+        "editor.diff_hunk.added.hollow_background": "{{ term.color2|alpha(0.06) }}",
+        "editor.diff_hunk.added.hollow_border": "{{ term.color2|alpha(0.4) }}",
+        "editor.diff_hunk.deleted.background": "{{ term.color1|alpha(0.17) }}",
+        "editor.diff_hunk.deleted.hollow_background": "{{ term.color1|alpha(0.08) }}",
+        "editor.diff_hunk.deleted.hollow_border": "{{ term.color1|alpha(0.5) }}",
+        "terminal.background": "#00000000",
+        "terminal.ansi.background": "{{ surface }}",
+        "terminal.foreground": "{{ term.color7 }}",
+        "terminal.bright_foreground": "{{ term.color15 }}",
+        "terminal.dim_foreground": "{{ text_dim }}",
+        "terminal.ansi.black": "{{ term.color0 }}",
+        "terminal.ansi.bright_black": "{{ term.color8 }}",
+        "terminal.ansi.dim_black": "{{ term.color0|mix(surface, 0.35) }}",
+        "terminal.ansi.red": "{{ term.color1 }}",
+        "terminal.ansi.bright_red": "{{ term.color9 }}",
+        "terminal.ansi.dim_red": "{{ term.color1|mix(surface, 0.35) }}",
+        "terminal.ansi.green": "{{ term.color2 }}",
+        "terminal.ansi.bright_green": "{{ term.color10 }}",
+        "terminal.ansi.dim_green": "{{ term.color2|mix(surface, 0.35) }}",
+        "terminal.ansi.yellow": "{{ term.color3 }}",
+        "terminal.ansi.bright_yellow": "{{ term.color11 }}",
+        "terminal.ansi.dim_yellow": "{{ term.color3|mix(surface, 0.35) }}",
+        "terminal.ansi.blue": "{{ term.color4 }}",
+        "terminal.ansi.bright_blue": "{{ term.color12 }}",
+        "terminal.ansi.dim_blue": "{{ term.color4|mix(surface, 0.35) }}",
+        "terminal.ansi.magenta": "{{ term.color5 }}",
+        "terminal.ansi.bright_magenta": "{{ term.color13 }}",
+        "terminal.ansi.dim_magenta": "{{ term.color5|mix(surface, 0.35) }}",
+        "terminal.ansi.cyan": "{{ term.color6 }}",
+        "terminal.ansi.bright_cyan": "{{ term.color14 }}",
+        "terminal.ansi.dim_cyan": "{{ term.color6|mix(surface, 0.35) }}",
+        "terminal.ansi.white": "{{ term.color7 }}",
+        "terminal.ansi.bright_white": "{{ term.color15 }}",
+        "terminal.ansi.dim_white": "{{ term.color7|mix(surface, 0.35) }}",
+        "link_text.hover": "{{ accent_bright }}",
+        "version_control.added": "{{ term.color2 }}",
+        "version_control.deleted": "{{ term.color9 }}",
+        "version_control.modified": "{{ term.color3 }}",
+        "version_control.renamed": "{{ term.color12 }}",
+        "version_control.conflict": "{{ term.color13 }}",
+        "version_control.ignored": "{{ text_dim }}",
+        "version_control.word_added": "{{ term.color2|alpha(0.3) }}",
+        "version_control.word_deleted": "{{ term.color1|alpha(0.42) }}",
+        "version_control.conflict_marker.ours": "{{ term.color2|alpha(0.12) }}",
+        "version_control.conflict_marker.theirs": "{{ term.color12|alpha(0.12) }}",
+        "vim.normal.background": "{{ accent }}",
+        "vim.normal.foreground": "{{ on_accent }}",
+        "vim.insert.background": "{{ term.color2 }}",
+        "vim.insert.foreground": "{{ void }}",
+        "vim.replace.background": "{{ term.color1 }}",
+        "vim.replace.foreground": "{{ term.color15 }}",
+        "vim.visual.background": "{{ sumire }}",
+        "vim.visual.foreground": "#ffffff",
+        "vim.visual_line.background": "{{ sumire }}",
+        "vim.visual_line.foreground": "#ffffff",
+        "vim.visual_block.background": "{{ sumire }}",
+        "vim.visual_block.foreground": "#ffffff",
+        "vim.helix_normal.background": "{{ accent }}",
+        "vim.helix_normal.foreground": "{{ on_accent }}",
+        "vim.helix_select.background": "{{ sumire }}",
+        "vim.helix_select.foreground": "#ffffff",
+        "vim.yank.background": "{{ sumire_bright|alpha(0.35) }}",
+        "vim.helix_jump_label.foreground": "{{ sumire_bright }}",
+        "conflict": "{{ term.color13 }}",
+        "conflict.background": "{{ term.color13|mix(surface, 0.86) }}",
+        "conflict.border": "{{ term.color13|mix(surface, 0.62) }}",
+        "created": "{{ term.color2 }}",
+        "created.background": "{{ term.color2|mix(surface, 0.86) }}",
+        "created.border": "{{ term.color2|mix(surface, 0.62) }}",
+        "deleted": "{{ term.color9 }}",
+        "deleted.background": "{{ term.color9|mix(surface, 0.86) }}",
+        "deleted.border": "{{ term.color9|mix(surface, 0.62) }}",
+        "error": "{{ error }}",
+        "error.background": "{{ error|mix(surface, 0.86) }}",
+        "error.border": "{{ error|mix(surface, 0.62) }}",
+        "hidden": "{{ text_dim }}",
+        "hidden.background": "{{ text_dim|mix(surface, 0.86) }}",
+        "hidden.border": "{{ text_dim|mix(surface, 0.62) }}",
+        "hint": "{{ text_dim }}",
+        "hint.background": "{{ text_dim|mix(surface, 0.86) }}",
+        "hint.border": "{{ text_dim|mix(surface, 0.62) }}",
+        "ignored": "{{ text_dim }}",
+        "ignored.background": "{{ text_dim|mix(surface, 0.86) }}",
+        "ignored.border": "{{ text_dim|mix(surface, 0.62) }}",
+        "info": "{{ info }}",
+        "info.background": "{{ info|mix(surface, 0.86) }}",
+        "info.border": "{{ info|mix(surface, 0.62) }}",
+        "modified": "{{ term.color3 }}",
+        "modified.background": "{{ term.color3|mix(surface, 0.86) }}",
+        "modified.border": "{{ term.color3|mix(surface, 0.62) }}",
+        "predictive": "{{ text_dim }}",
+        "predictive.background": "{{ text_dim|mix(surface, 0.86) }}",
+        "predictive.border": "{{ text_dim|mix(surface, 0.62) }}",
+        "renamed": "{{ term.color12 }}",
+        "renamed.background": "{{ term.color12|mix(surface, 0.86) }}",
+        "renamed.border": "{{ term.color12|mix(surface, 0.62) }}",
+        "success": "{{ ok }}",
+        "success.background": "{{ ok|mix(surface, 0.86) }}",
+        "success.border": "{{ ok|mix(surface, 0.62) }}",
+        "unreachable": "{{ text_dim }}",
+        "unreachable.background": "{{ text_dim|mix(surface, 0.86) }}",
+        "unreachable.border": "{{ text_dim|mix(surface, 0.62) }}",
+        "warning": "{{ warning }}",
+        "warning.background": "{{ warning|mix(surface, 0.86) }}",
+        "warning.border": "{{ warning|mix(surface, 0.62) }}",
+        "accents": [
+          "{{ term.color13 }}",
+          "{{ term.color14 }}",
+          "{{ term.color11 }}",
+          "{{ term.color12 }}",
+          "{{ term.color10 }}"
+        ],
+        "players": [
+          {
+            "cursor": "{{ sumire_bright }}",
+            "background": "{{ sumire }}",
+            "selection": "{{ accent|alpha(0.38) }}"
+          },
+          {
+            "cursor": "{{ term.color14 }}",
+            "background": "{{ term.color14 }}",
+            "selection": "{{ term.color14|alpha(0.24) }}"
+          },
+          {
+            "cursor": "{{ term.color11 }}",
+            "background": "{{ term.color11 }}",
+            "selection": "{{ term.color11|alpha(0.24) }}"
+          },
+          {
+            "cursor": "{{ term.color10 }}",
+            "background": "{{ term.color10 }}",
+            "selection": "{{ term.color10|alpha(0.24) }}"
+          },
+          {
+            "cursor": "{{ term.color12 }}",
+            "background": "{{ term.color12 }}",
+            "selection": "{{ term.color12|alpha(0.24) }}"
+          },
+          {
+            "cursor": "{{ term.color9 }}",
+            "background": "{{ term.color9 }}",
+            "selection": "{{ term.color9|alpha(0.24) }}"
+          },
+          {
+            "cursor": "{{ term.color13 }}",
+            "background": "{{ term.color13 }}",
+            "selection": "{{ term.color13|alpha(0.24) }}"
+          },
+          {
+            "cursor": "{{ term.color3 }}",
+            "background": "{{ term.color3 }}",
+            "selection": "{{ term.color3|alpha(0.24) }}"
+          }
+        ],
+        "syntax": {
+          "attribute": {
+            "color": "{{ term.color11 }}"
+          },
+          "boolean": {
+            "color": "{{ term.color3 }}"
+          },
+          "comment": {
+            "color": "{{ text_dim }}",
+            "font_style": "italic"
+          },
+          "comment.doc": {
+            "color": "{{ text_muted }}",
+            "font_style": "italic"
+          },
+          "constant": {
+            "color": "{{ term.color3 }}"
+          },
+          "constructor": {
+            "color": "{{ term.color14 }}"
+          },
+          "diff.minus": {
+            "color": "{{ term.color9 }}"
+          },
+          "diff.plus": {
+            "color": "{{ term.color10 }}"
+          },
+          "embedded": {
+            "color": "{{ text }}"
+          },
+          "emphasis": {
+            "color": "{{ accent_bright }}"
+          },
+          "emphasis.strong": {
+            "color": "{{ accent_bright }}",
+            "font_weight": 700
+          },
+          "enum": {
+            "color": "{{ term.color14 }}"
+          },
+          "function": {
+            "color": "{{ term.color12 }}"
+          },
+          "hint": {
+            "color": "{{ text_dim }}"
+          },
+          "keyword": {
+            "color": "{{ term.color13 }}"
+          },
+          "label": {
+            "color": "{{ term.color11 }}"
+          },
+          "link_text": {
+            "color": "{{ accent_bright }}",
+            "font_style": "italic"
+          },
+          "link_uri": {
+            "color": "{{ term.color14 }}"
+          },
+          "namespace": {
+            "color": "{{ term.color14 }}"
+          },
+          "number": {
+            "color": "{{ term.color3 }}"
+          },
+          "operator": {
+            "color": "{{ term.color6 }}"
+          },
+          "predictive": {
+            "color": "{{ text_dim }}"
+          },
+          "preproc": {
+            "color": "{{ term.color11 }}"
+          },
+          "primary": {
+            "color": "{{ text }}"
+          },
+          "property": {
+            "color": "{{ text }}"
+          },
+          "punctuation": {
+            "color": "{{ text_muted }}"
+          },
+          "punctuation.bracket": {
+            "color": "{{ text_muted }}"
+          },
+          "punctuation.delimiter": {
+            "color": "{{ text_muted }}"
+          },
+          "punctuation.list_marker": {
+            "color": "{{ term.color13 }}"
+          },
+          "punctuation.markup": {
+            "color": "{{ text_muted }}"
+          },
+          "punctuation.special": {
+            "color": "{{ term.color13 }}"
+          },
+          "selector": {
+            "color": "{{ term.color13 }}"
+          },
+          "selector.pseudo": {
+            "color": "{{ term.color3 }}"
+          },
+          "string": {
+            "color": "{{ term.color2 }}"
+          },
+          "string.escape": {
+            "color": "{{ term.color3 }}"
+          },
+          "string.regex": {
+            "color": "{{ term.color10 }}"
+          },
+          "string.special": {
+            "color": "{{ term.color3 }}"
+          },
+          "string.special.symbol": {
+            "color": "{{ term.color3 }}"
+          },
+          "tag": {
+            "color": "{{ term.color13 }}"
+          },
+          "text.literal": {
+            "color": "{{ term.color2 }}"
+          },
+          "title": {
+            "color": "{{ accent_bright }}",
+            "font_weight": 600
+          },
+          "type": {
+            "color": "{{ term.color14 }}"
+          },
+          "variable": {
+            "color": "{{ text }}"
+          },
+          "variable.parameter": {
+            "color": "{{ on_accent_soft }}"
+          },
+          "variable.special": {
+            "color": "{{ term.color13 }}"
+          },
+          "variant": {
+            "color": "{{ term.color3 }}"
+          }
+        }
+      }
+    }
+  ]
+}

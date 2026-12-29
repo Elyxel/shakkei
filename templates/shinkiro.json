@@ -1,0 +1,32 @@
+{
+    "surface": "{{ surface }}",
+    "surfaceContainer": "{{ container }}",
+    "surfaceContainerHigh": "{{ container_high }}",
+    "surfaceContainerHighest": "{{ container_highest }}",
+    "surfaceText": "{{ text }}",
+    "surfaceTextVariant": "{{ text_muted }}",
+
+    "outline": "{{ outline }}",
+    "outlineVariant": "{{ line }}",
+
+    "primary": "{{ accent }}",
+    "primaryText": "{{ on_accent }}",
+    "secondaryContainer": "{{ accent_soft }}",
+    "secondaryContainerText": "{{ on_accent_soft }}",
+
+    "errorColor": "{{ error }}",
+
+    "surfaceVoid": "{{ void }}",
+    "surfaceTextDim": "{{ text_dim }}",
+    "primaryDeep": "{{ accent_deep }}",
+    "primaryBright": "{{ accent_bright }}",
+    "sumire": "{{ sumire }}",
+    "sumireDeep": "{{ sumire_deep }}",
+    "sumireBright": "{{ sumire_bright }}",
+    "glow": "{{ glow }}",
+    "warningColor": "{{ warning }}",
+    "okColor": "{{ ok }}",
+    "infoColor": "{{ info }}",
+    "glass": {{ glass }},
+    "light": {{ light }}
+}

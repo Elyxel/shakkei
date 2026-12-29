@@ -1,0 +1,47 @@
+{
+  "colors": {
+    "frame": "{{ surface }}",
+    "frame_inactive": "{{ surface }}",
+    "tab_background_text": "{{ text_muted }}",
+    "tab_background_separator": "{{ line }}",
+    "tab_selected": "{{ container_high }}",
+    "tab_text": "{{ text }}",
+    "tab_line": "{{ container_high }}",
+    "tab_loading": "{{ accent_bright }}",
+
+    "toolbar": "{{ container }}",
+    "toolbar_text": "{{ text }}",
+    "toolbar_top_separator": "{{ container }}",
+    "toolbar_bottom_separator": "{{ line }}",
+    "toolbar_vertical_separator": "{{ line }}",
+    "icons": "{{ text_muted }}",
+    "icons_attention": "{{ sumire_bright }}",
+    "button_background_hover": "{{ container_high }}",
+    "button_background_active": "{{ container_highest }}",
+
+    "toolbar_field": "{{ surface }}",
+    "toolbar_field_text": "{{ text }}",
+    "toolbar_field_border": "{{ surface }}",
+    "toolbar_field_focus": "{{ surface }}",
+    "toolbar_field_text_focus": "{{ text }}",
+    "toolbar_field_border_focus": "{{ accent_bright }}",
+    "toolbar_field_highlight": "{{ accent }}",
+    "toolbar_field_highlight_text": "{{ on_accent }}",
+
+    "popup": "{{ container }}",
+    "popup_text": "{{ text }}",
+    "popup_border": "{{ line }}",
+    "popup_highlight": "{{ accent_soft }}",
+    "popup_highlight_text": "{{ on_accent_soft }}",
+
+    "sidebar": "{{ surface }}",
+    "sidebar_text": "{{ text }}",
+    "sidebar_border": "{{ line }}",
+    "sidebar_highlight": "{{ accent_soft }}",
+    "sidebar_highlight_text": "{{ on_accent_soft }}",
+
+    "ntp_background": "{{ surface|mix(accent, 0.12) }}",
+    "ntp_card_background": "{{ container }}",
+    "ntp_text": "{{ text }}"
+  }
+}

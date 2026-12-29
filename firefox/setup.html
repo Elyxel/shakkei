@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set up Shakkei</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="setup.css">
+</head>
+<body>
+  <main>
+    <img src="icon.svg" alt="" width="88" height="88">
+    <h1>One more step</h1>
+    <p>The add-on takes its colours from <b>Shakkei</b>, a small program for Linux, and could not reach it yet. Install it once and Firefox follows your wallpaper.</p>
+    <ol>
+      <li>Install the program. It needs <a href="https://rustup.rs">Rust</a>.
+        <pre>git clone https://github.com/Elyxel/shakkei
+cargo install --path shakkei</pre>
+      </li>
+      <li>Take the colours from your wallpaper.
+        <pre>shakkei init
+shakkei set ~/Pictures/wallpaper.jpg</pre>
+      </li>
+      <li>Let Firefox ask for them. If the command prints a <code>sudo</code> line, run it too.
+        <pre>shakkei firefox</pre>
+      </li>
+      <li>Come back to Firefox or switch a tab.</li>
+    </ol>
+    <p class="note">Nothing changed? Set <code>enabled = true</code> for the <code>firefox</code> target in <code>~/.config/shakkei/config.toml</code> and run <code>shakkei refresh</code>. The <a href="https://github.com/Elyxel/shakkei#firefox">guide</a> has the rest.</p>
+  </main>
+</body>
+</html>

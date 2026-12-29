@@ -1,0 +1,23 @@
+{
+  "categories": {
+    "firefox": [
+      "appearance"
+    ]
+  },
+  "summary": {
+    "en-US": "Paints Firefox in the colours of your wallpaper. A companion for Shakkei on Linux: no daemon, no access to your pages."
+  },
+  "description": {
+    "en-US": "**Shakkei** (借景, \"borrowed scenery\") takes colours from your wallpaper and keeps them calm and readable. This add-on brings them to the Firefox window: tabs, toolbar, address bar, menus and sidebar.\n\n**You need the Shakkei program** (Linux only). The add-on does nothing without it. It is free and open source: https://github.com/Elyxel/shakkei\n\n1. `git clone https://github.com/Elyxel/shakkei && cargo install --path shakkei`\n2. `shakkei init`, then `shakkei set ~/Pictures/wallpaper.jpg`\n3. `shakkei firefox`, and run the `sudo` line if it prints one\n\n**How it behaves**\n\n- No daemon and no polling. When you come to a Firefox window or switch a tab, it starts `shakkei` for a few milliseconds and repaints only if the colours changed.\n- Two permissions: `theme` and `nativeMessaging`. No access to sites, tab addresses, history or the network.\n- Collects no data.\n- Dark theme only.\n\nTested with the Arch Linux package and Mozilla's Nightly build. Sandboxed builds (Flatpak, Snap) are not tested.\n\nMade with generative AI: written together with Claude by Anthropic."
+  },
+  "homepage": {
+    "en-US": "https://github.com/Elyxel/shakkei"
+  },
+  "support_url": {
+    "en-US": "https://github.com/Elyxel/shakkei/issues"
+  },
+  "version": {
+    "license": "MIT",
+    "approval_notes": "The add-on needs the companion native application \"shakkei\" (Linux only, MIT, Rust): https://github.com/Elyxel/shakkei\n\nTo test it on Linux with Rust installed:\n  git clone https://github.com/Elyxel/shakkei\n  cargo install --path shakkei\n  shakkei init\n  shakkei set --color '#7650e2'\n  shakkei firefox\n(run the printed sudo command if there is one, and set enabled = true for the \"firefox\" target in ~/.config/shakkei/config.toml if it is off). Then focus the Firefox window: the theme changes.\n\nWithout the application the add-on opens one local setup page after installation and does nothing else.\nNo build step: the submitted files are the sources."
+  }
+}

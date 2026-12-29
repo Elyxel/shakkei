@@ -1,0 +1,108 @@
+# Shakkei: colours for the desktop, borrowed from the wallpaper.
+# Apply with `shakkei set <wallpaper>`, repeat with `shakkei refresh`.
+
+# How the colour of the wallpaper sounds in the accent:
+#   "gentle"  every wallpaper keeps its colour, quieter the further it is from violet
+#   "free"    the colour nearly as it is, at full strength
+#   "violet"  only indigo, violet and plum, on any wallpaper
+spectrum = "gentle"
+
+# How much dark surfaces follow the wallpaper: 0 keeps the violet ink of the house,
+# 1 follows the wallpaper fully.
+borrow = 0.5
+
+# Terminal colours. "calm" keeps red and green full, leans blue to violet and
+# makes yellow and cyan quieter. "clear" gives all six at full strength.
+terminal = "calm"
+
+# "main" takes the light that fills the wallpaper.
+# "lantern" takes a small warm light far away, when there is one.
+light = "main"
+
+# More programs: put a folder with app.toml and a template into apps/ beside this file.
+# `shakkei list` shows everything that is connected.
+
+[[target]]
+name = "shinkiro"
+enabled = true
+template = "builtin:shinkiro"
+output = "~/.config/quickshell/shinkiro/colors.json"
+
+[[target]]
+name = "hyprland"
+enabled = @hyprland@
+template = "builtin:hyprland"
+output = "~/.config/hypr/colors.lua"
+reload = "hyprctl reload >/dev/null"
+
+[[target]]
+name = "hyprlock"
+enabled = @hyprlock@
+template = "builtin:hyprlock"
+output = "~/.config/hypr/hyprlock-colors.conf"
+
+# kitty.conf needs the line: include themes/shakkei.conf
+[[target]]
+name = "kitty"
+enabled = @kitty@
+template = "builtin:kitty"
+output = "~/.config/kitty/themes/shakkei.conf"
+reload = "pkill -USR1 -x kitty || true"
+
+# Zed picks the file up by itself. Choose the theme "Shakkei" once.
+[[target]]
+name = "zed"
+enabled = @zed@
+template = "builtin:zed"
+output = "~/.config/zed/themes/shakkei.json"
+
+# In LazyVim set `colorscheme = "shakkei"`. Open windows repaint by themselves.
+[[target]]
+name = "neovim"
+enabled = @neovim@
+template = "builtin:neovim"
+output = "~/.local/share/nvim/site/colors/shakkei.lua"
+
+[[target]]
+name = "lualine"
+enabled = @neovim@
+template = "builtin:lualine"
+output = "~/.local/share/nvim/site/lua/lualine/themes/shakkei.lua"
+
+# Telegram watches the file by itself. Load it once:
+# Settings, Chat Settings, Choose from file.
+# `background` is the picture behind the chats: "builtin:night", "builtin:pond",
+# "builtin:mist" or a path to your own SVG. Without it Telegram keeps its own.
+[[target]]
+name = "telegram"
+enabled = @telegram@
+template = "builtin:telegram"
+background = "builtin:night"
+output = "~/.local/share/shakkei/shakkei.tdesktop-theme"
+
+# Firefox needs our add-on and `shakkei firefox`, both once. The add-on reads this file.
+[[target]]
+name = "firefox"
+enabled = @firefox@
+template = "builtin:firefox"
+output = "~/.local/share/shakkei/firefox.json"
+
+# nmtui and other newt programs read the file named in NEWT_COLORS_FILE.
+[[target]]
+name = "newt"
+enabled = @nmtui@
+template = "builtin:newt"
+output = "~/.config/newt/shakkei"
+
+# Names and modes of your devices: `openrgb --list-devices`.
+[[target]]
+name = "openrgb"
+enabled = @openrgb@
+template = "builtin:openrgb"
+output = "~/.cache/shakkei/openrgb.sh"
+reload = "sh \"$SHAKKEI_OUTPUT\""
+
+[target.vars]
+devices = [
+  # { name = "MSI GeForce RTX 4090 Gaming X Trio", mode = "direct" },
+]
